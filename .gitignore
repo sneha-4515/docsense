@@ -1,0 +1,19 @@
+__pycache__/
+.pytest_cache/
+venv/
+.venv/
+node_modules/
+dist/
+.env
+*.pem
+*.key
+# documents and everything derived from them stay local: they may be private
+data/*
+!data/corpus_manifest.csv
+!data/raw_pdfs/
+data/raw_pdfs/*
+!data/raw_pdfs/.gitkeep
+!data/benchmarks/
+data/benchmarks/*
+!data/benchmarks/questions.json
+.DS_Store

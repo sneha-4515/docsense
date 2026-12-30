@@ -1,0 +1,46 @@
+filename,url,category,source
+attention_is_all_you_need.pdf,https://arxiv.org/pdf/1706.03762,research_paper,arXiv 1706.03762
+bert.pdf,https://arxiv.org/pdf/1810.04805,research_paper,arXiv 1810.04805
+gpt3_few_shot_learners.pdf,https://arxiv.org/pdf/2005.14165,research_paper,arXiv 2005.14165
+rag_lewis_2020.pdf,https://arxiv.org/pdf/2005.11401,research_paper,arXiv 2005.11401
+llama2.pdf,https://arxiv.org/pdf/2307.09288,research_paper,arXiv 2307.09288
+llama1.pdf,https://arxiv.org/pdf/2302.13971,research_paper,arXiv 2302.13971
+gpt4_technical_report.pdf,https://arxiv.org/pdf/2303.08774,research_paper,arXiv 2303.08774
+chain_of_thought.pdf,https://arxiv.org/pdf/2201.11903,research_paper,arXiv 2201.11903
+constitutional_ai.pdf,https://arxiv.org/pdf/2212.08073,research_paper,arXiv 2212.08073
+rag_survey_gao.pdf,https://arxiv.org/pdf/2312.10997,research_paper,arXiv 2312.10997
+lost_in_the_middle.pdf,https://arxiv.org/pdf/2307.03172,research_paper,arXiv 2307.03172
+instructgpt.pdf,https://arxiv.org/pdf/2203.02155,research_paper,arXiv 2203.02155
+lora.pdf,https://arxiv.org/pdf/2106.09685,research_paper,arXiv 2106.09685
+qlora.pdf,https://arxiv.org/pdf/2305.14314,research_paper,arXiv 2305.14314
+dpr.pdf,https://arxiv.org/pdf/2004.04906,research_paper,arXiv 2004.04906
+t5.pdf,https://arxiv.org/pdf/1910.10683,research_paper,arXiv 1910.10683
+vit.pdf,https://arxiv.org/pdf/2010.11929,research_paper,arXiv 2010.11929
+retro.pdf,https://arxiv.org/pdf/2112.04426,research_paper,arXiv 2112.04426
+self_rag.pdf,https://arxiv.org/pdf/2310.11511,research_paper,arXiv 2310.11511
+hyde.pdf,https://arxiv.org/pdf/2212.10496,research_paper,arXiv 2212.10496
+react.pdf,https://arxiv.org/pdf/2210.03629,research_paper,arXiv 2210.03629
+chinchilla.pdf,https://arxiv.org/pdf/2203.15556,research_paper,arXiv 2203.15556
+palm.pdf,https://arxiv.org/pdf/2204.02311,research_paper,arXiv 2204.02311
+foundation_models_opportunities.pdf,https://arxiv.org/pdf/2108.07258,research_paper,arXiv 2108.07258
+mistral7b.pdf,https://arxiv.org/pdf/2310.06825,research_paper,arXiv 2310.06825
+scaling_laws.pdf,https://arxiv.org/pdf/2001.08361,research_paper,arXiv 2001.08361
+gopher.pdf,https://arxiv.org/pdf/2112.11446,research_paper,arXiv 2112.11446
+opt.pdf,https://arxiv.org/pdf/2205.01068,research_paper,arXiv 2205.01068
+nist_ai_rmf_1_0.pdf,https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf,policy,NIST AI 100-1
+AMD_2022_10K.pdf,https://raw.githubusercontent.com/patronus-ai/financebench/main/pdfs/AMD_2022_10K.pdf,annual_report,SEC filing via FinanceBench
+AMERICANEXPRESS_2022_10K.pdf,https://raw.githubusercontent.com/patronus-ai/financebench/main/pdfs/AMERICANEXPRESS_2022_10K.pdf,annual_report,SEC filing via FinanceBench
+BOEING_2022_10K.pdf,https://raw.githubusercontent.com/patronus-ai/financebench/main/pdfs/BOEING_2022_10K.pdf,annual_report,SEC filing via FinanceBench
+PEPSICO_2022_10K.pdf,https://raw.githubusercontent.com/patronus-ai/financebench/main/pdfs/PEPSICO_2022_10K.pdf,annual_report,SEC filing via FinanceBench
+AMCOR_2023_10K.pdf,https://raw.githubusercontent.com/patronus-ai/financebench/main/pdfs/AMCOR_2023_10K.pdf,annual_report,SEC filing via FinanceBench
+3M_2022_10K.pdf,https://raw.githubusercontent.com/patronus-ai/financebench/main/pdfs/3M_2022_10K.pdf,annual_report,SEC filing via FinanceBench
+AES_2022_10K.pdf,https://raw.githubusercontent.com/patronus-ai/financebench/main/pdfs/AES_2022_10K.pdf,annual_report,SEC filing via FinanceBench
+BESTBUY_2023_10K.pdf,https://raw.githubusercontent.com/patronus-ai/financebench/main/pdfs/BESTBUY_2023_10K.pdf,annual_report,SEC filing via FinanceBench
+JOHNSON_JOHNSON_2022_10K.pdf,https://raw.githubusercontent.com/patronus-ai/financebench/main/pdfs/JOHNSON_JOHNSON_2022_10K.pdf,annual_report,SEC filing via FinanceBench
+PFIZER_2021_10K.pdf,https://raw.githubusercontent.com/patronus-ai/financebench/main/pdfs/PFIZER_2021_10K.pdf,annual_report,SEC filing via FinanceBench
+CORNING_2022_10K.pdf,https://raw.githubusercontent.com/patronus-ai/financebench/main/pdfs/CORNING_2022_10K.pdf,annual_report,SEC filing via FinanceBench
+3M_2023Q2_10Q.pdf,https://raw.githubusercontent.com/patronus-ai/financebench/main/pdfs/3M_2023Q2_10Q.pdf,quarterly_report,SEC filing via FinanceBench
+ULTABEAUTY_2023Q4_EARNINGS.pdf,https://raw.githubusercontent.com/patronus-ai/financebench/main/pdfs/ULTABEAUTY_2023Q4_EARNINGS.pdf,earnings_release,SEC filing via FinanceBench
+MGMRESORTS_2022Q4_EARNINGS.pdf,https://raw.githubusercontent.com/patronus-ai/financebench/main/pdfs/MGMRESORTS_2022Q4_EARNINGS.pdf,earnings_release,SEC filing via FinanceBench
+osra_tgc_minutes_2024_10_17.pdf,https://raw.githubusercontent.com/openrobotics/technical_governance_committee_minutes/main/20241017%20-%20TGC%20Meeting%20Minutes%20-%2017%20Oct%202024.pdf,meeting_notes,Open Source Robotics Alliance
+osra_tgc_minutes_2025_03_27.pdf,https://raw.githubusercontent.com/openrobotics/technical_governance_committee_minutes/main/20250327%20-%20TGC%20Meeting%20Minutes%20-%2027%20Mar%202025.pdf,meeting_notes,Open Source Robotics Alliance

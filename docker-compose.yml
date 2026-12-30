@@ -1,0 +1,19 @@
+# Put OPENAI_API_KEY in backend/.env first, then: docker compose up --build   ->  http://localhost:8080
+services:
+  backend:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    env_file: backend/.env
+    environment:                       # these win over backend/.env
+      CORS_ORIGINS: '["http://localhost:8080"]'
+      DATA_DIR: /app/data
+      EMBEDDING_BACKEND: onnx
+      ENABLE_RERANKER: "false"
+    volumes: ["docsense-data:/app/data", "./data/benchmarks/questions.json:/app/data/benchmarks/questions.json:ro", "model-cache:/home/app/.cache"]
+    ports: ["127.0.0.1:8000:8000"]     # this machine only; set API_KEY before exposing it more widely
+  frontend:
+    build: { context: frontend, args: { VITE_API_URL: "http://localhost:8000" } }
+    ports: ["127.0.0.1:8080:80"]
+    depends_on: { backend: { condition: service_healthy } }
+volumes:
+  docsense-data:
+  model-cache:

@@ -1,0 +1,1433 @@
+[
+ {
+  "question_id": "fact_01",
+  "category": "factual",
+  "question": "What translation score did the original Transformer reach on English to German?",
+  "gold_answer": "28.4 BLEU on the WMT 2014 English-to-German task.",
+  "gold_facts": [
+   "28.4"
+  ],
+  "gold_pages": [
+   {
+    "doc": "attention_is_all_you_need.pdf",
+    "page": 1
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "attention_is_all_you_need.pdf",
+    "page": 1,
+    "quote": "Our model achieves 28.4 BLEU on the WMT 2014"
+   }
+  ],
+  "evidence": "Our model achieves 28.4 BLEU on the WMT 2014",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "fact_02",
+  "category": "factual",
+  "question": "How many warmup steps were used when training the Transformer?",
+  "gold_answer": "4000 warmup steps.",
+  "gold_facts": [
+   "4000"
+  ],
+  "gold_pages": [
+   {
+    "doc": "attention_is_all_you_need.pdf",
+    "page": 7
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "attention_is_all_you_need.pdf",
+    "page": 7,
+    "quote": "We used warmup_steps = 4000"
+   }
+  ],
+  "evidence": "We used warmup_steps = 4000",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "fact_03",
+  "category": "factual",
+  "question": "How many parameters does the large version of BERT have?",
+  "gold_answer": "340 million.",
+  "gold_facts": [
+   "340M"
+  ],
+  "gold_pages": [
+   {
+    "doc": "bert.pdf",
+    "page": 3
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "bert.pdf",
+    "page": 3,
+    "quote": "Total Parameters=340M"
+   }
+  ],
+  "evidence": "Total Parameters=340M",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "fact_04",
+  "category": "factual",
+  "question": "By how much does LoRA cut the count of trainable parameters versus fully fine-tuning GPT-3?",
+  "gold_answer": "By 10,000 times (and GPU memory by 3 times).",
+  "gold_facts": [
+   "10,000"
+  ],
+  "gold_pages": [
+   {
+    "doc": "lora.pdf",
+    "page": 1
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "lora.pdf",
+    "page": 1,
+    "quote": "LoRA can reduce the number of trainable parameters by 10,000 times"
+   }
+  ],
+  "evidence": "LoRA can reduce the number of trainable parameters by 10,000 times",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "fact_05",
+  "category": "factual",
+  "question": "How many passages are in the Wikipedia index used by the RAG paper, and how long is each?",
+  "gold_answer": "21M documents made of disjoint 100-word chunks.",
+  "gold_facts": [
+   "21M",
+   "100-word"
+  ],
+  "gold_pages": [
+   {
+    "doc": "rag_lewis_2020.pdf",
+    "page": 4
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "rag_lewis_2020.pdf",
+    "page": 4,
+    "quote": "split into disjoint 100-word chunks, to make a total of 21M documents"
+   }
+  ],
+  "evidence": "split into disjoint 100-word chunks, to make a total of 21M documents",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "fact_06",
+  "category": "factual",
+  "question": "What carbon footprint, in tons of CO2 equivalent, is estimated for developing OPT-175B?",
+  "gold_answer": "75 tons CO2eq (GPT-3: about 500, Gopher: 380).",
+  "gold_facts": [
+   "75"
+  ],
+  "gold_pages": [
+   {
+    "doc": "opt.pdf",
+    "page": 9
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "opt.pdf",
+    "page": 9,
+    "quote": "estimated carbon emissions footprint (CO2eq) of 75 tons"
+   }
+  ],
+  "evidence": "estimated carbon emissions footprint (CO2eq) of 75 tons",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "fact_07",
+  "category": "factual",
+  "question": "What did AMD pay in total to acquire Xilinx, and when did the deal close?",
+  "gold_answer": "$48.8 billion total purchase consideration; completed February 14, 2022.",
+  "gold_facts": [
+   "48.8 billion",
+   "February 14, 2022"
+  ],
+  "gold_pages": [
+   {
+    "doc": "AMD_2022_10K.pdf",
+    "page": 71
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "AMD_2022_10K.pdf",
+    "page": 71,
+    "quote": "for a total purchase consideration of $48.8 billion"
+   }
+  ],
+  "evidence": "for a total purchase consideration of $48.8 billion",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "fact_08",
+  "category": "factual",
+  "question": "How large was Boeing's workforce at the end of 2022?",
+  "gold_answer": "Approximately 156,000 (142,000 at the end of 2021).",
+  "gold_facts": [
+   "156,000"
+  ],
+  "gold_pages": [
+   {
+    "doc": "BOEING_2022_10K.pdf",
+    "page": 4
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "BOEING_2022_10K.pdf",
+    "page": 4,
+    "quote": "total workforce was approximately 156,000 and 142,000"
+   }
+  ],
+  "evidence": "total workforce was approximately 156,000 and 142,000",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "fact_09",
+  "category": "factual",
+  "question": "When will 3M stop manufacturing PFAS?",
+  "gold_answer": "By the end of 2025.",
+  "gold_facts": [
+   "2025"
+  ],
+  "gold_pages": [
+   {
+    "doc": "3M_2022_10K.pdf",
+    "page": 11
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "3M_2022_10K.pdf",
+    "page": 11,
+    "quote": "exiting all PFAS manufacturing by the end of 2025"
+   }
+  ],
+  "evidence": "exiting all PFAS manufacturing by the end of 2025",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "fact_10",
+  "category": "factual",
+  "question": "How much did Ulta Beauty's sales grow over the whole of fiscal 2022?",
+  "gold_answer": "18.3%, to $10.2 billion from $8.6 billion.",
+  "gold_facts": [
+   "18.3%",
+   "10.2 billion"
+  ],
+  "gold_pages": [
+   {
+    "doc": "ULTABEAUTY_2023Q4_EARNINGS.pdf",
+    "page": 2
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "ULTABEAUTY_2023Q4_EARNINGS.pdf",
+    "page": 2,
+    "quote": "Net sales increased 18.3% to $10.2 billion"
+   }
+  ],
+  "evidence": "Net sales increased 18.3% to $10.2 billion",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "fact_11",
+  "category": "factual",
+  "question": "What were MGM Resorts' consolidated net revenues for full year 2022?",
+  "gold_answer": "$13.1 billion, up 36% from $9.7 billion.",
+  "gold_facts": [
+   "13.1 billion"
+  ],
+  "gold_pages": [
+   {
+    "doc": "MGMRESORTS_2022Q4_EARNINGS.pdf",
+    "page": 3
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "MGMRESORTS_2022Q4_EARNINGS.pdf",
+    "page": 3,
+    "quote": "Consolidated net revenues of $13.1 billion"
+   }
+  ],
+  "evidence": "Consolidated net revenues of $13.1 billion",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "fact_12",
+  "category": "factual",
+  "question": "In how many countries does Corning have employees and how many does it employ?",
+  "gold_answer": "57,500 full- and part-time employees in 44 countries.",
+  "gold_facts": [
+   "57,500",
+   "44"
+  ],
+  "gold_pages": [
+   {
+    "doc": "CORNING_2022_10K.pdf",
+    "page": 8
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "CORNING_2022_10K.pdf",
+    "page": 8,
+    "quote": "57,500 full- and part-time employees in 44 countries"
+   }
+  ],
+  "evidence": "57,500 full- and part-time employees in 44 countries",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "fact_13",
+  "category": "factual",
+  "question": "By what date does AES plan to leave coal power?",
+  "gold_answer": "It announced its intent to exit coal generation by year-end 2025, subject to necessary approvals.",
+  "gold_facts": [
+   "2025"
+  ],
+  "gold_pages": [
+   {
+    "doc": "AES_2022_10K.pdf",
+    "page": 106
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "AES_2022_10K.pdf",
+    "page": 106,
+    "quote": "exit coal generation by year-end 2025"
+   }
+  ],
+  "evidence": "exit coal generation by year-end 2025",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "fact_14",
+  "category": "factual",
+  "question": "What time did the Open Robotics governance committee meeting on 17 October 2024 finish, and who closed it?",
+  "gold_answer": "Geoff Biggs adjourned the meeting at 16:36 UTC.",
+  "gold_facts": [
+   "Geoff Biggs",
+   "16:36"
+  ],
+  "gold_pages": [
+   {
+    "doc": "osra_tgc_minutes_2024_10_17.pdf",
+    "page": 4
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "osra_tgc_minutes_2024_10_17.pdf",
+    "page": 4,
+    "quote": "Geoff Biggs adjourned the meeting at 16:36 UTC"
+   }
+  ],
+  "evidence": "Geoff Biggs adjourned the meeting at 16:36 UTC",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "fact_15",
+  "category": "factual",
+  "question": "What date was proposed for the end of life of ROS 1 Noetic?",
+  "gold_answer": "Tentatively May 31, 2025.",
+  "gold_facts": [
+   "May 31, 2025"
+  ],
+  "gold_pages": [
+   {
+    "doc": "osra_tgc_minutes_2025_03_27.pdf",
+    "page": 2
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "osra_tgc_minutes_2025_03_27.pdf",
+    "page": 2,
+    "quote": "tentatively scheduled for May 31, 2025"
+   }
+  ],
+  "evidence": "tentatively scheduled for May 31, 2025",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "fact_16",
+  "category": "factual",
+  "question": "What share of American Express revenue came from outside the United States in 2022?",
+  "gold_answer": "Approximately 22 percent of total revenues net of interest expense.",
+  "gold_facts": [
+   "22 percent"
+  ],
+  "gold_pages": [
+   {
+    "doc": "AMERICANEXPRESS_2022_10K.pdf",
+    "page": 38
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "AMERICANEXPRESS_2022_10K.pdf",
+    "page": 38,
+    "quote": "approximately 22 percent of our total revenues net of interest expense"
+   }
+  ],
+  "evidence": "approximately 22 percent of our total revenues net of interest expense",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "extr_01",
+  "category": "extraction",
+  "question": "List AMD's 2022 net revenue for the Data Center, Client and Gaming segments.",
+  "gold_answer": "Data Center $6 billion, Client $6.2 billion, Gaming $6.8 billion.",
+  "gold_facts": [
+   "6 billion",
+   "6.2 billion",
+   "6.8 billion"
+  ],
+  "gold_pages": [
+   {
+    "doc": "AMD_2022_10K.pdf",
+    "page": 48
+   },
+   {
+    "doc": "AMD_2022_10K.pdf",
+    "page": 49
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "AMD_2022_10K.pdf",
+    "page": 48,
+    "quote": "Data Center net revenue of $6 billion in 2022"
+   },
+   {
+    "doc": "AMD_2022_10K.pdf",
+    "page": 49,
+    "quote": "Gaming net revenue of $6.8 billion in 2022"
+   }
+  ],
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "extr_02",
+  "category": "extraction",
+  "question": "List the four core functions of the NIST AI Risk Management Framework.",
+  "gold_answer": "Govern, Map, Measure, Manage.",
+  "gold_facts": [
+   "govern",
+   "map",
+   "measure",
+   "manage"
+  ],
+  "gold_pages": [
+   {
+    "doc": "nist_ai_rmf_1_0.pdf",
+    "page": 25
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "nist_ai_rmf_1_0.pdf",
+    "page": 25,
+    "quote": "the Core is composed of four functions: GOVERN, MAP, MEASURE, and MANAGE"
+   }
+  ],
+  "evidence": "the Core is composed of four functions: GOVERN, MAP, MEASURE, and MANAGE",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "extr_03",
+  "category": "extraction",
+  "question": "List every characteristic of trustworthy AI named by NIST.",
+  "gold_answer": "Valid and reliable; safe; secure and resilient; accountable and transparent; explainable and interpretable; privacy-enhanced; fair with harmful bias managed.",
+  "gold_facts": [
+   "valid and reliable",
+   "safe",
+   "secure and resilient",
+   "accountable and transparent",
+   "explainable and interpretable",
+   "privacy-enhanced",
+   "fair"
+  ],
+  "gold_pages": [
+   {
+    "doc": "nist_ai_rmf_1_0.pdf",
+    "page": 17
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "nist_ai_rmf_1_0.pdf",
+    "page": 17,
+    "quote": "valid and reliable, safe, secure and resilient, accountable and transparent"
+   }
+  ],
+  "evidence": "valid and reliable, safe, secure and resilient, accountable and transparent",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "extr_04",
+  "category": "extraction",
+  "question": "List Boeing's total backlog at the end of 2022 and 2021.",
+  "gold_answer": "$404,381 million in 2022 and $377,499 million in 2021.",
+  "gold_facts": [
+   "404,381",
+   "377,499"
+  ],
+  "gold_pages": [
+   {
+    "doc": "BOEING_2022_10K.pdf",
+    "page": 29
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "BOEING_2022_10K.pdf",
+    "page": 29,
+    "quote": "Total Backlog $404,381 $377,499"
+   }
+  ],
+  "evidence": "Total Backlog $404,381 $377,499",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "extr_05",
+  "category": "extraction",
+  "question": "List American Express total revenues net of interest expense for 2020, 2021 and 2022.",
+  "gold_answer": "$36,087 million, $42,380 million and $52,862 million.",
+  "gold_facts": [
+   "36,087",
+   "42,380",
+   "52,862"
+  ],
+  "gold_pages": [
+   {
+    "doc": "AMERICANEXPRESS_2022_10K.pdf",
+    "page": 44
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "AMERICANEXPRESS_2022_10K.pdf",
+    "page": 44,
+    "quote": "Total revenues net of interest expense $ 52,862 $ 42,380 $ 36,087"
+   }
+  ],
+  "evidence": "Total revenues net of interest expense $ 52,862 $ 42,380 $ 36,087",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "extr_06",
+  "category": "extraction",
+  "question": "List the foundries AMD relies on for its chips.",
+  "gold_answer": "TSMC, GLOBALFOUNDRIES, UMC and Samsung.",
+  "gold_facts": [
+   "TSMC",
+   "GLOBALFOUNDRIES",
+   "Samsung"
+  ],
+  "gold_pages": [
+   {
+    "doc": "AMD_2022_10K.pdf",
+    "page": 23
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "AMD_2022_10K.pdf",
+    "page": 23,
+    "quote": "We also utilize TSMC, United Microelectronics Corporation (UMC) and Samsung Electronics Co., Ltd."
+   }
+  ],
+  "evidence": "We also utilize TSMC, United Microelectronics Corporation (UMC) and Samsung Electronics Co., Ltd.",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "extr_07",
+  "category": "extraction",
+  "question": "List 3M's employee numbers: total, in the United States and international.",
+  "gold_answer": "92,000 total, 37,000 in the United States, 55,000 internationally.",
+  "gold_facts": [
+   "92,000",
+   "37,000",
+   "55,000"
+  ],
+  "gold_pages": [
+   {
+    "doc": "3M_2022_10K.pdf",
+    "page": 6
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "3M_2022_10K.pdf",
+    "page": 6,
+    "quote": "approximately 37,000 employed in the United States and 55,000 employed internationally"
+   }
+  ],
+  "evidence": "approximately 37,000 employed in the United States and 55,000 employed internationally",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "extr_08",
+  "category": "extraction",
+  "question": "List the three stages of RAG research described in the RAG survey.",
+  "gold_answer": "Naive RAG, Advanced RAG, Modular RAG.",
+  "gold_facts": [
+   "Naive RAG",
+   "Advanced RAG",
+   "Modular RAG"
+  ],
+  "gold_pages": [
+   {
+    "doc": "rag_survey_gao.pdf",
+    "page": 2
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "rag_survey_gao.pdf",
+    "page": 2,
+    "quote": "Naive RAG, Advanced RAG, and Modular RAG"
+   }
+  ],
+  "evidence": "Naive RAG, Advanced RAG, and Modular RAG",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "cros_01",
+  "category": "cross_doc",
+  "question": "Which 3 documents mention supply-chain risk, and how do their mitigation strategies differ?",
+  "gold_answer": "Any three filings that discuss it, for example: Corning closely monitors sole-sourced and scarce materials; 3M manages inventories, keeps strategic supplier relationships and qualifies additional sources; Amcor seeks alternative sources; Boeing monitors supplier health while ramping up.",
+  "gold_pages": [
+   {
+    "doc": "CORNING_2022_10K.pdf",
+    "page": 7
+   },
+   {
+    "doc": "3M_2022_10K.pdf",
+    "page": 6
+   },
+   {
+    "doc": "AMCOR_2023_10K.pdf",
+    "page": 17
+   },
+   {
+    "doc": "BOEING_2022_10K.pdf",
+    "page": 10
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "CORNING_2022_10K.pdf",
+    "page": 7,
+    "quote": "we closely monitor raw materials and equipment with limited availability or sole-sourced suppliers"
+   },
+   {
+    "doc": "3M_2022_10K.pdf",
+    "page": 6,
+    "quote": "qualification of additional supply sources"
+   },
+   {
+    "doc": "AMCOR_2023_10K.pdf",
+    "page": 17,
+    "quote": "seeking alternative sources of supply for key raw materials"
+   },
+   {
+    "doc": "BOEING_2022_10K.pdf",
+    "page": 10,
+    "quote": "We continue to monitor the health and stability of the supply chain"
+   }
+  ],
+  "gold_docs": [
+   "3M_2022_10K.pdf",
+   "AMCOR_2023_10K.pdf",
+   "AMD_2022_10K.pdf",
+   "AES_2022_10K.pdf",
+   "BESTBUY_2023_10K.pdf",
+   "BOEING_2022_10K.pdf",
+   "CORNING_2022_10K.pdf",
+   "JOHNSON_JOHNSON_2022_10K.pdf",
+   "PEPSICO_2022_10K.pdf",
+   "PFIZER_2021_10K.pdf",
+   "3M_2023Q2_10Q.pdf"
+  ],
+  "min_docs": 3,
+  "note": "The assignment's own test case. Any 3 of gold_docs count as complete.",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "cros_02",
+  "category": "cross_doc",
+  "question": "Which companies have a plan that finishes in 2025 to stop an environmentally harmful activity?",
+  "gold_answer": "3M (PFAS manufacturing by the end of 2025) and AES (coal generation by year-end 2025).",
+  "gold_pages": [
+   {
+    "doc": "3M_2022_10K.pdf",
+    "page": 11
+   },
+   {
+    "doc": "AES_2022_10K.pdf",
+    "page": 106
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "3M_2022_10K.pdf",
+    "page": 11,
+    "quote": "exiting all PFAS manufacturing by the end of 2025"
+   },
+   {
+    "doc": "AES_2022_10K.pdf",
+    "page": 106,
+    "quote": "exit coal generation by year-end 2025"
+   }
+  ],
+  "gold_docs": [
+   "3M_2022_10K.pdf",
+   "AES_2022_10K.pdf"
+  ],
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "cros_03",
+  "category": "cross_doc",
+  "question": "Which papers present methods that add retrieved passages to a language model?",
+  "gold_answer": "RAG (Lewis), RETRO and Self-RAG (REALM-style prior work and the RAG survey also discuss it).",
+  "gold_pages": [
+   {
+    "doc": "rag_lewis_2020.pdf",
+    "page": 4
+   },
+   {
+    "doc": "retro.pdf",
+    "page": 1
+   },
+   {
+    "doc": "self_rag.pdf",
+    "page": 1
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "rag_lewis_2020.pdf",
+    "page": 4,
+    "quote": "build a single MIPS index using FAISS"
+   },
+   {
+    "doc": "retro.pdf",
+    "page": 1,
+    "quote": "conditioning on document chunks retrieved from a large corpus"
+   },
+   {
+    "doc": "self_rag.pdf",
+    "page": 1,
+    "quote": "generates and reflects on retrieved passages"
+   }
+  ],
+  "gold_docs": [
+   "rag_lewis_2020.pdf",
+   "retro.pdf",
+   "self_rag.pdf"
+  ],
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "cros_04",
+  "category": "cross_doc",
+  "question": "Which papers report training a language model with 175 billion parameters?",
+  "gold_answer": "GPT-3 and OPT.",
+  "gold_pages": [
+   {
+    "doc": "gpt3_few_shot_learners.pdf",
+    "page": 1
+   },
+   {
+    "doc": "opt.pdf",
+    "page": 3
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "gpt3_few_shot_learners.pdf",
+    "page": 1,
+    "quote": "an autoregressive language model with 175 billion parameters"
+   },
+   {
+    "doc": "opt.pdf",
+    "page": 3,
+    "quote": "We trained OPT-175B on 992 80GB A100 GPUs"
+   }
+  ],
+  "gold_docs": [
+   "gpt3_few_shot_learners.pdf",
+   "opt.pdf"
+  ],
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "cros_05",
+  "category": "cross_doc",
+  "question": "Across the documents, which companies say how many people they employ, and which of 3M, PepsiCo and Pfizer is largest?",
+  "gold_answer": "PepsiCo is the largest with about 315,000; 3M about 92,000; Pfizer about 79,000.",
+  "gold_pages": [
+   {
+    "doc": "3M_2022_10K.pdf",
+    "page": 6
+   },
+   {
+    "doc": "PEPSICO_2022_10K.pdf",
+    "page": 12
+   },
+   {
+    "doc": "PFIZER_2021_10K.pdf",
+    "page": 18
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "3M_2022_10K.pdf",
+    "page": 6,
+    "quote": "employed approximately 92,000 people"
+   },
+   {
+    "doc": "PEPSICO_2022_10K.pdf",
+    "page": 12,
+    "quote": "approximately 315,000 people worldwide"
+   },
+   {
+    "doc": "PFIZER_2021_10K.pdf",
+    "page": 18,
+    "quote": "we employed approximately 79,000 people worldwide"
+   }
+  ],
+  "gold_docs": [
+   "3M_2022_10K.pdf",
+   "PEPSICO_2022_10K.pdf",
+   "PFIZER_2021_10K.pdf"
+  ],
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "cros_06",
+  "category": "cross_doc",
+  "question": "Which papers train a model using feedback in place of, or in addition to, plain supervised data?",
+  "gold_answer": "InstructGPT (human feedback) and Constitutional AI (AI feedback).",
+  "gold_pages": [
+   {
+    "doc": "instructgpt.pdf",
+    "page": 1
+   },
+   {
+    "doc": "constitutional_ai.pdf",
+    "page": 1
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "instructgpt.pdf",
+    "page": 1,
+    "quote": "human feedback"
+   },
+   {
+    "doc": "constitutional_ai.pdf",
+    "page": 1,
+    "quote": "RL from AI Feedback"
+   }
+  ],
+  "gold_docs": [
+   "constitutional_ai.pdf",
+   "instructgpt.pdf"
+  ],
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "cros_07",
+  "category": "cross_doc",
+  "question": "Which papers reduce the cost of fine-tuning large models with low-rank adapters?",
+  "gold_answer": "LoRA and QLoRA.",
+  "gold_pages": [
+   {
+    "doc": "lora.pdf",
+    "page": 1
+   },
+   {
+    "doc": "qlora.pdf",
+    "page": 1
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "lora.pdf",
+    "page": 1,
+    "quote": "reduce the number of trainable parameters by 10,000 times"
+   },
+   {
+    "doc": "qlora.pdf",
+    "page": 1,
+    "quote": "QLoRA"
+   }
+  ],
+  "gold_docs": [
+   "lora.pdf",
+   "qlora.pdf"
+  ],
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "cros_08",
+  "category": "cross_doc",
+  "question": "Which reports mention disruption caused by the conflict in Ukraine?",
+  "gold_answer": "At least PepsiCo, Amcor and 3M.",
+  "gold_pages": [
+   {
+    "doc": "PEPSICO_2022_10K.pdf",
+    "page": 14
+   },
+   {
+    "doc": "AMCOR_2023_10K.pdf",
+    "page": 16
+   },
+   {
+    "doc": "3M_2022_10K.pdf",
+    "page": 10
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "PEPSICO_2022_10K.pdf",
+    "page": 14,
+    "quote": "our operations in Ukraine remain suspended"
+   },
+   {
+    "doc": "AMCOR_2023_10K.pdf",
+    "page": 16,
+    "quote": "supply chain disruptions, significant inflationary pressure"
+   },
+   {
+    "doc": "3M_2022_10K.pdf",
+    "page": 10,
+    "quote": "supply disruption due to the conflict"
+   }
+  ],
+  "gold_docs": [
+   "PEPSICO_2022_10K.pdf",
+   "AMCOR_2023_10K.pdf",
+   "3M_2022_10K.pdf",
+   "BOEING_2022_10K.pdf",
+   "AES_2022_10K.pdf",
+   "JOHNSON_JOHNSON_2022_10K.pdf",
+   "PFIZER_2021_10K.pdf",
+   "AMD_2022_10K.pdf",
+   "AMERICANEXPRESS_2022_10K.pdf",
+   "BESTBUY_2023_10K.pdf",
+   "3M_2023Q2_10Q.pdf"
+  ],
+  "min_docs": 3,
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "comp_01",
+  "category": "comparison",
+  "question": "Compare Gopher and Chinchilla on parameter count and training tokens.",
+  "gold_answer": "Gopher: 280 billion parameters, 300 billion tokens. Chinchilla: 70 billion parameters, 1.4 trillion tokens.",
+  "gold_facts": [
+   "280",
+   "70",
+   "1.4 trillion"
+  ],
+  "gold_pages": [
+   {
+    "doc": "chinchilla.pdf",
+    "page": 3
+   },
+   {
+    "doc": "gopher.pdf",
+    "page": 7
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "chinchilla.pdf",
+    "page": 3,
+    "quote": "Chinchilla 70 Billion 1.4 Trillion"
+   },
+   {
+    "doc": "gopher.pdf",
+    "page": 7,
+    "quote": "we train Gopher on 300B tokens"
+   }
+  ],
+  "gold_docs": [
+   "chinchilla.pdf",
+   "gopher.pdf"
+  ],
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "comp_02",
+  "category": "comparison",
+  "question": "Compare how OPT-175B and PaLM were trained in terms of hardware.",
+  "gold_answer": "OPT-175B used 992 80GB A100 GPUs; PaLM used 6144 TPU v4 chips with Pathways.",
+  "gold_facts": [
+   "992",
+   "6144"
+  ],
+  "gold_pages": [
+   {
+    "doc": "opt.pdf",
+    "page": 1
+   },
+   {
+    "doc": "palm.pdf",
+    "page": 1
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "opt.pdf",
+    "page": 1,
+    "quote": "992 80GB A100 GPUs"
+   },
+   {
+    "doc": "palm.pdf",
+    "page": 1,
+    "quote": "trained PaLM on 6144 TPU v4 chips"
+   }
+  ],
+  "gold_docs": [
+   "opt.pdf",
+   "palm.pdf"
+  ],
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "comp_03",
+  "category": "comparison",
+  "question": "How does Corning's approach to scarce materials differ from 3M's?",
+  "gold_answer": "Corning says it closely monitors limited-availability and sole-sourced items; 3M manages inventories, builds strategic supplier relationships and qualifies additional sources.",
+  "gold_pages": [
+   {
+    "doc": "CORNING_2022_10K.pdf",
+    "page": 7
+   },
+   {
+    "doc": "3M_2022_10K.pdf",
+    "page": 6
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "CORNING_2022_10K.pdf",
+    "page": 7,
+    "quote": "we closely monitor raw materials and equipment with limited availability or sole-sourced suppliers"
+   },
+   {
+    "doc": "3M_2022_10K.pdf",
+    "page": 6,
+    "quote": "qualification of additional supply sources"
+   }
+  ],
+  "gold_docs": [
+   "3M_2022_10K.pdf",
+   "CORNING_2022_10K.pdf"
+  ],
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "comp_04",
+  "category": "comparison",
+  "question": "Compare the claims about parameter efficiency made by RETRO and InstructGPT relative to GPT-3.",
+  "gold_answer": "RETRO is comparable to GPT-3 on the Pile with 25x fewer parameters; outputs of the 1.3B InstructGPT are preferred to the 175B GPT-3 with 100x fewer parameters.",
+  "gold_facts": [
+   "25",
+   "100"
+  ],
+  "gold_pages": [
+   {
+    "doc": "retro.pdf",
+    "page": 1
+   },
+   {
+    "doc": "instructgpt.pdf",
+    "page": 1
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "retro.pdf",
+    "page": 1,
+    "quote": "despite using 25× fewer parameters"
+   },
+   {
+    "doc": "instructgpt.pdf",
+    "page": 1,
+    "quote": "despite having 100x fewer parameters"
+   }
+  ],
+  "gold_docs": [
+   "instructgpt.pdf",
+   "retro.pdf"
+  ],
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "comp_05",
+  "category": "comparison",
+  "question": "Compare how HyDE and DPR obtain vectors for retrieval.",
+  "gold_answer": "HyDE has an instruction-following model write a hypothetical document and embeds it, with no relevance labels; DPR trains dense question and passage encoders.",
+  "gold_pages": [
+   {
+    "doc": "hyde.pdf",
+    "page": 1
+   },
+   {
+    "doc": "dpr.pdf",
+    "page": 1
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "hyde.pdf",
+    "page": 1,
+    "quote": "zero-shot instructs an instruction-following language model"
+   },
+   {
+    "doc": "dpr.pdf",
+    "page": 1,
+    "quote": "our dense retriever outperforms a strong Lucene"
+   }
+  ],
+  "gold_docs": [
+   "dpr.pdf",
+   "hyde.pdf"
+  ],
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "comp_06",
+  "category": "comparison",
+  "question": "Compare 2022 full-year sales growth at AMD and Ulta Beauty.",
+  "gold_answer": "AMD grew 44% to $23.6 billion; Ulta Beauty grew 18.3% to $10.2 billion.",
+  "gold_facts": [
+   "44%",
+   "18.3%"
+  ],
+  "gold_pages": [
+   {
+    "doc": "AMD_2022_10K.pdf",
+    "page": 43
+   },
+   {
+    "doc": "ULTABEAUTY_2023Q4_EARNINGS.pdf",
+    "page": 2
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "AMD_2022_10K.pdf",
+    "page": 43,
+    "quote": "Net revenue for 2022 was $23.6 billion, an increase of 44%"
+   },
+   {
+    "doc": "ULTABEAUTY_2023Q4_EARNINGS.pdf",
+    "page": 2,
+    "quote": "Net sales increased 18.3% to $10.2 billion"
+   }
+  ],
+  "gold_docs": [
+   "AMD_2022_10K.pdf",
+   "ULTABEAUTY_2023Q4_EARNINGS.pdf"
+  ],
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "clai_01",
+  "category": "claim",
+  "question": "Llama 2 was pretrained on 2 trillion tokens.",
+  "gold_answer": "Stated directly.",
+  "gold_pages": [
+   {
+    "doc": "llama2.pdf",
+    "page": 5
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "llama2.pdf",
+    "page": 5,
+    "quote": "We trained on 2 trillion tokens of data"
+   }
+  ],
+  "evidence": "We trained on 2 trillion tokens of data",
+  "gold_verdict": "supported",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "clai_02",
+  "category": "claim",
+  "question": "Pfizer's total revenue in 2021 was $81.3 billion.",
+  "gold_answer": "Stated directly.",
+  "gold_pages": [
+   {
+    "doc": "PFIZER_2021_10K.pdf",
+    "page": 32
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "PFIZER_2021_10K.pdf",
+    "page": 32,
+    "quote": "$81.3 billion"
+   }
+  ],
+  "evidence": "$81.3 billion",
+  "gold_verdict": "supported",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "clai_03",
+  "category": "claim",
+  "question": "OPT-175B produced a larger carbon footprint than GPT-3.",
+  "gold_answer": "Contradicted: one seventh of GPT-3's.",
+  "gold_pages": [
+   {
+    "doc": "opt.pdf",
+    "page": 1
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "opt.pdf",
+    "page": 1,
+    "quote": "requiring only 1/7th the carbon footprint to develop"
+   }
+  ],
+  "evidence": "requiring only 1/7th the carbon footprint to develop",
+  "gold_verdict": "unsupported",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "clai_04",
+  "category": "claim",
+  "question": "PaLM was trained on 4096 TPU v3 chips.",
+  "gold_answer": "Contradicted: 6144 TPU v4 chips.",
+  "gold_pages": [
+   {
+    "doc": "palm.pdf",
+    "page": 1
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "palm.pdf",
+    "page": 1,
+    "quote": "trained PaLM on 6144 TPU v4 chips"
+   }
+  ],
+  "evidence": "trained PaLM on 6144 TPU v4 chips",
+  "gold_verdict": "unsupported",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "clai_05",
+  "category": "claim",
+  "question": "Language models use information in the middle of a long context as well as information at the start.",
+  "gold_answer": "Contradicted: performance is lowest in the middle.",
+  "gold_pages": [
+   {
+    "doc": "lost_in_the_middle.pdf",
+    "page": 1
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "lost_in_the_middle.pdf",
+    "page": 1,
+    "quote": "U-shaped performance curve"
+   }
+  ],
+  "evidence": "U-shaped performance curve",
+  "gold_verdict": "unsupported",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "clai_06",
+  "category": "claim",
+  "question": "AMD's client segment revenue and gaming segment revenue both grew in 2022.",
+  "gold_answer": "Gaming grew 21%, client fell 10%.",
+  "gold_pages": [
+   {
+    "doc": "AMD_2022_10K.pdf",
+    "page": 48
+   }
+  ],
+  "gold_evidence": [
+   {
+    "doc": "AMD_2022_10K.pdf",
+    "page": 48,
+    "quote": "Client net revenue of $6.2 billion in 2022 decreased by 10%"
+   }
+  ],
+  "evidence": "Client net revenue of $6.2 billion in 2022 decreased by 10%",
+  "gold_verdict": "partially_supported",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "unan_01",
+  "category": "unanswerable",
+  "question": "What was Tesla's vehicle delivery count in 2022?",
+  "answerable": false,
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "unan_02",
+  "category": "unanswerable",
+  "question": "How many parameters does GPT-4 have?",
+  "answerable": false,
+  "note": "GPT-4's report says it gives no details of model size.",
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "unan_03",
+  "category": "unanswerable",
+  "question": "What is the home address of Boeing's chief executive?",
+  "answerable": false,
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "unan_04",
+  "category": "unanswerable",
+  "question": "What score did Mistral 7B get on the 2025 International Mathematical Olympiad?",
+  "answerable": false,
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "unan_05",
+  "category": "unanswerable",
+  "question": "How many robots did Open Robotics sell in 2024?",
+  "answerable": false,
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ },
+ {
+  "question_id": "unan_06",
+  "category": "unanswerable",
+  "question": "What will AMD's net revenue be in 2030?",
+  "answerable": false,
+  "reviewed": true,
+  "reviewed_by": "AI (evidence quote checked against the PDF page; not yet checked by a person)",
+  "human_checked": false
+ }
+]
